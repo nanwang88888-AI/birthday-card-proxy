@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src *;">
 <title>🎂 Birthday Card Maker</title>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -555,7 +556,7 @@
     const prompt = `Write a short, funny, warm birthday card message for ${name}, who is turning ${age} and loves ${hobby}. You must work in the adjective "${adjective}" and the plural noun "${pluralnoun}" somewhere in the message in a creative, funny way. Make it personal, witty, and genuinely funny. Keep it 3–5 sentences, conversational, no hashtags, no emojis inside the message itself. Just the message text, nothing else.`;
 
     // ⬇️ Replace this URL with your Render proxy URL after deploying
-    const PROXY_URL = 'https://birthday-card-proxy.onrender.com/api/generate';;
+    const PROXY_URL = 'https://YOUR-RENDER-APP-NAME.onrender.com/api/generate';
 
     try {
       const response = await fetch(PROXY_URL, {
